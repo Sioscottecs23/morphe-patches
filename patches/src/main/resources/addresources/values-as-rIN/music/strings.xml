@@ -681,6 +681,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music ভিডিঅ’ শ্বটচ</string>
   <string name="morphe_music_yandex_music_video_shot_summary">যদি গানটোৰ এটা থাকে, তেন্তে Yandex Music ৰ ভিডিঅ’ শ্বট প্লেয়াৰৰ পৃষ্ঠভূমিত দেখুৱাব। সকলো দেশত উপলব্ধ নহয়</string>
   <string name="morphe_music_artwork_background_brightness_title">পৃষ্ঠভূমি ভিডিঅ’ৰ উজ্জ্বলতা</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">তলৰ গ্ৰেডিয়েণ্ট লুকুৱাওক</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">প্লেয়াৰৰ তলৰ অংশত গ্ৰেডিয়েণ্ট অবিহনে বেকগ্ৰাউণ্ড ভিডিঅ\'টো দেখুৱাব</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music এনিমেটেড আৰ্টৱৰ্ক</string>
   <string name="morphe_music_apple_music_artwork_summary">যদি এলবামটোৰ এটা থাকে, তেন্তে প্লেয়াৰত Apple Music ৰ এনিমেটেড এলবাম আৰ্টৱৰ্ক দেখুৱাব</string>
   <string name="morphe_music_animated_artwork_priority_title">পছন্দ কৰা আৰ্টৱৰ্ক</string>

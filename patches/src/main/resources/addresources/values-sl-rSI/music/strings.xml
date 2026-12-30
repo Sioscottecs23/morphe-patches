@@ -724,6 +724,8 @@ Baza podatkov je licencirana pod licenco ODC Open Database License (ODbL). Vnosi
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music videoposnetki</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Če pesem ima videoposnetek Yandex Music, ga prikaže kot ozadje predzalnika. Ni na voljo v vseh državah</string>
   <string name="morphe_music_artwork_background_brightness_title">Jasnost ozadnjega videoposnetka</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Skrij spodnji gradient</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Prikaže ozadje v obliki videa do dna predvornika, brez gradienta, ki skriva njegov spodnji del</string>
   <string name="morphe_music_apple_music_artwork_title">Animirane naslovnice Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Če album ima animirano umetnino Apple Music, jo prikaže v predzalniku</string>
   <string name="morphe_music_animated_artwork_priority_title">Prednostno umetniško delo</string>

@@ -726,6 +726,8 @@ Cơ sở dữ liệu được cấp phép theo Giấy phép Cơ sở dữ liệu
   <string name="morphe_music_yandex_music_video_shot_title">Đoạn video Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Hiển thị đoạn video của Yandex Music làm nền của trình phát, nếu bài hát có. Không có sẵn ở tất cả các quốc gia</string>
   <string name="morphe_music_artwork_background_brightness_title">Độ sáng video nền</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Ẩn dải màu chuyển sắc ở dưới cùng</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Hiển thị video nền xuống tận dưới cùng của trình phát, không có dải màu chuyển sắc che mất phần dưới</string>
   <string name="morphe_music_apple_music_artwork_title">Ảnh bìa động Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Hiển thị tác phẩm nghệ thuật album hoạt hình của Apple Music trong trình phát, nếu album có</string>
   <string name="morphe_music_animated_artwork_priority_title">Tác phẩm nghệ thuật ưu tiên</string>

@@ -726,6 +726,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Відэафрагменты Яндекс Музыкі</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Паказвае відэафрагмент Яндекс Музыкі ў якасці фона плеера, калі ён ёсць. Даступна не ў усіх краінах</string>
   <string name="morphe_music_artwork_background_brightness_title">Яркасць фонавага відэа</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Схаваць ніжні градыянт</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Паказвае фонавае відэа да самага ніза плеера, без градыянта, які закрывае яго ніжнюю частку</string>
   <string name="morphe_music_apple_music_artwork_title">Анімаваная вокладка Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Паказвае анімаваную вокладку альбома Apple Music у плееры, калі яна ёсць</string>
   <string name="morphe_music_animated_artwork_priority_title">Прыярытэтная обложка</string>

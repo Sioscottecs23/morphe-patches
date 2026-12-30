@@ -726,6 +726,8 @@ Baza de date este licențiată sub Licența Bazei de Date Deschise ODC (ODbL). I
   <string name="morphe_music_yandex_music_video_shot_title">Cadre video Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Afișează cadrul video de la Yandex Music ca fundal al playerului, dacă piesa are unul. Nu este disponibil în toate țările</string>
   <string name="morphe_music_artwork_background_brightness_title">Luminozitatea videoclipului de fundal</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Ascunde gradientul de jos</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Afișează videoclipul de fundal până în partea de jos a playerului, fără gradientul care îi ascunde partea inferioară</string>
   <string name="morphe_music_apple_music_artwork_title">Coperta animată Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Afișează coperta animată a albumului de la Apple Music în player, dacă albumul are una</string>
   <string name="morphe_music_animated_artwork_priority_title">Copertă preferată</string>

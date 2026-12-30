@@ -726,6 +726,8 @@ Databáza je licencovaná podľa ODC Open Database License (ODbL). Zápisy zo So
   <string name="morphe_music_yandex_music_video_shot_title">Videoklipy Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Zobrazuje videoklip Yandex Music ako pozadie prehrávača, ak ho skladba má. Nie je dostupné vo všetkých krajinách</string>
   <string name="morphe_music_artwork_background_brightness_title">Jas pozadia videa</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Skryť spodný gradient</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Zobrazí pozadie vo videu až po spodnú časť prehrávača, bez gradientu, ktorý zakryva jeho dolnú časť</string>
   <string name="morphe_music_apple_music_artwork_title">Animovaný obal Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Zobrazuje animovaný obal albumu Apple Music v prehrávači, ak ho album má</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferovaná grafika</string>

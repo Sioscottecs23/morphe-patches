@@ -726,6 +726,8 @@ Verilənlər bazası ODC Open Database License (ODbL) lisenziyası ilə təmin e
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video kadrları</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Mahnının Yandex Music video kadru varsa, onu pleyerin fonunda göstərir. Bütün ölkələrdə mövcud deyil</string>
   <string name="morphe_music_artwork_background_brightness_title">Fon videosunun parlaqlığı</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Aşağıdakı qradiyenti gizlət</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Arxa fon videosunu pleyerin aşağı hissəsinə qədər, aşağı hissəni gizlədən qradiyent olmadan göstərir</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music animasiyalı cildi</string>
   <string name="morphe_music_apple_music_artwork_summary">Alboma aid varsa, Apple Music-in animasiyalı albom üz qabıqlarını pleyerdə göstərir</string>
   <string name="morphe_music_animated_artwork_priority_title">Üstünlük verilən sənət əsəri</string>

@@ -713,12 +713,12 @@ Second \"item\" text"</string>
   <!-- The placeholder is a short count, such as 1.25M. -->
   <string name="morphe_action_button_subscribers">%s مشترك</string>
   <string name="morphe_action_button_subscribers_one">%s مشترك</string>
-  <string name="morphe_portrait_subscribers_suffix_title">إظهار لاحقة المشتركين</string>
+  <string name="morphe_portrait_subscribers_suffix_title">عرض لاحقة المشتركين</string>
   <string name="morphe_portrait_subscribers_suffix_summary">إضافة كلمة \"مشتركين\" بعد عدد المشتركين، مثل 1.25 مليون مشترك</string>
   <string name="morphe_portrait_single_row_title">إبقاء أزرار الوضع العمودي في صف واحد</string>
-  <string name="morphe_portrait_single_row_summary">إظهار صورة القناة الرمزية، وزر الاشتراك أو الجرس، وأزرار الإجراءات في صف واحد قابل للتمرير، باستخدام تخطيط شريط إجراءات الفيديو الكلاسيكي ذو الصف الواحد. يظهر عدد المشتركين أسفل زر الاشتراك أو الجرس</string>
+  <string name="morphe_portrait_single_row_summary">يعرض صورة القناة الرمزية، زر الاشتراك أو الجرس، وأزرار الإجراءات في صف واحد قابل للتمرير، باستخدام تخطيط شريط إجراءات الفيديو الكلاسيكي ذو الصف الواحد. يظهر عدد المشتركين أسفل زر الاشتراك أو الجرس</string>
   <string name="morphe_compact_portrait_single_row_title">تقليل التباعد في الصف الواحد</string>
-  <string name="morphe_compact_portrait_single_row_summary">تقريب صورة القناة الرمزية، وزر الاشتراك أو الجرس، وأزرار الإجراءات من بعضها البعض</string>
+  <string name="morphe_compact_portrait_single_row_summary">تقريب صورة القناة الرمزية، زر الاشتراك أو الجرس، وأزرار الإجراءات من بعضها البعض</string>
   <string name="morphe_portrait_subscriber_count_position_title">موضع عدد المشتركين (صفان)</string>
   <string name="morphe_portrait_subscriber_count_position_name">بجانب اسم القناة</string>
   <string name="morphe_portrait_subscriber_count_position_side">بجانب زر الاشتراك أو الجرس</string>
@@ -732,7 +732,7 @@ Second \"item\" text"</string>
   <string name="morphe_compact_action_button_spacing_title">تقليل تباعد الأزرار</string>
   <string name="morphe_compact_action_button_spacing_summary">تقريب أزرار الإجراءات من بعضها البعض، بما في ذلك الفجوة التي تلي زر الإعجاب وعدم الإعجاب</string>
   <string name="morphe_hide_action_button_labels_title">إخفاء تسميات زر الإجراء</string>
-  <string name="morphe_hide_action_button_labels_summary">إظهار أيقونات الأزرار فقط مثل التنزيل والحفظ والإبلاغ. مع الاحتفاظ بعدد الإعجابات والتسميات في القوائم</string>
+  <string name="morphe_hide_action_button_labels_summary">يعرض أيقونات الأزرار فقط مثل التنزيل، الحفظ، الإبلاغ. مع الاحتفاظ بعدد الإعجابات والتسميات في القوائم</string>
   <string name="morphe_portrait_button_shape_title">شكل الزر</string>
   <string name="morphe_portrait_button_shape_entry_1">الأصلية</string>
   <string name="morphe_portrait_button_shape_entry_2">دائرة</string>
@@ -2005,7 +2005,7 @@ Second \"item\" text"</string>
   <string name="morphe_miniplayer_docked_summary">يربط المشغل المصغر بشريط التنقل وجوانب الشاشة، بدلًا من جعله يطفو فوقهما</string>
   <string name="morphe_miniplayer_glass_summary">يظهر المشغل المصغر كزجاج شبه شفاف بزوايا مستديرة، مثل شريط التنقل الزجاجي. يتطلب تفعيل شريط التنقل الزجاجي</string>
   <string name="morphe_miniplayer_tab_glass_title">علامة تبويب المشغل المصغر المخفية</string>
-  <string name="morphe_miniplayer_tab_glass_summary">تظهر علامة التبويب التي يتم عرضها عندما يكون المشغل المصغر مخفياً بجانب الشاشة على شكل زجاج فوق الصفحة. تتطلب نظام Android 12 أو إصداراً أحدث</string>
+  <string name="morphe_miniplayer_tab_glass_summary">تظهر علامة التبويب التي يتم عرضها عندما يكون المشغل المصغر مخفيًا بجانب الشاشة على شكل زجاج فوق الصفحة. تتطلب نظام Android 12 أو إصدارًا أحدث</string>
   <string name="morphe_miniplayer_hide_overlay_buttons_title">إخفاء أزرار الواجهة</string>
   <string name="morphe_miniplayer_hide_title_title">إخفاء العنوان والقناة</string>
   <string name="morphe_miniplayer_not_available_title">مشغلات مصغرة إضافية</string>
@@ -2302,7 +2302,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">ينقل مشغل الفيديو العمودي إلى أسفل فتحة الكاميرا عند إخفاء شريط الحالة، مما يترك شريطًا فارغًا في الأعلى. قم بإيقاف تشغيل هذا الخيار للسماح للفيديو بملء الشاشة خلف فتحة الكاميرا</string>
   <!-- layout.refresh.glassRefreshIndicatorPatch -->
   <string name="morphe_refresh_indicator_glass_title">مؤشر التحديث</string>
-  <string name="morphe_refresh_indicator_glass_summary">تظهر الدائرة التي يتم عرضها عند سحب الخلاصة لأسفل لتحديثها على شكل زجاج فوق الخلاصة. تتطلب نظام Android 12 أو إصداراً أحدث</string>
+  <string name="morphe_refresh_indicator_glass_summary">تظهر الدائرة التي يتم عرضها عند سحب الخلاصة لأسفل لتحديثها على شكل زجاج فوق الخلاصة. تتطلب نظام Android 12 أو إصدارًا أحدث</string>
   <!-- layout.topbar.glassTopBarPatch -->
   <string name="morphe_glass_top_bar_screen_title">الشريط العلوي</string>
   <string name="morphe_top_bar_glass_title">شريط علوي زجاجي</string>

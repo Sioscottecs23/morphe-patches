@@ -726,6 +726,8 @@ Baza podataka je licencirana pod ODC Open Database License (ODbL). Unosi iz Soul
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video snimci</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Prikazuje video snimak Yandex Music-a kao pozadinu plejera, ako pjesma ima snimak. Nije dostupno u svim zemljama</string>
   <string name="morphe_music_artwork_background_brightness_title">Osvjetljenost pozadinskog videa</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Sakrij donji gradijent</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Prikazuje pozadinski video do dna plejera, bez gradijenta koji sakriva njegov donji dio</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music animirani omot</string>
   <string name="morphe_music_apple_music_artwork_summary">Prikazuje animirani omot albuma Apple Music-a u plejeru, ako album ima animirani omot</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferirani omot</string>

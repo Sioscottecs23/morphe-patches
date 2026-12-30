@@ -726,6 +726,8 @@ Okładka pliku z urządzenia jest wyświetlana tylko wtedy, gdy zalogujesz się 
   <string name="morphe_music_yandex_music_video_shot_title">Klipy filmowe Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Wyświetla klip filmowy Yandex Music jako tło odtwarzacza, jeśli utwór go posiada. Niedostępne we wszystkich krajach</string>
   <string name="morphe_music_artwork_background_brightness_title">Jasność filmu w tle</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Ukryj dolny gradient</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Wyświetla wideo w tle do samego dołu odtwarzacza, bez gradientu ukrywającego jego dolną część</string>
   <string name="morphe_music_apple_music_artwork_title">Animowane okładki z Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Wyświetla animowaną okładkę albumu z Apple Music w odtwarzaczu, jeśli album ją posiada</string>
   <string name="morphe_music_animated_artwork_priority_title">Preferowana okładka</string>

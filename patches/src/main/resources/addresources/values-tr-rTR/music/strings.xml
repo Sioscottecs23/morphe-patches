@@ -726,6 +726,8 @@ Veritabanı ODC Açık Veritabanı Lisansı (ODbL) kapsamında lisanslanmıştı
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music video klipleri</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Şarkının varsa Yandex Music video klibini oynatıcının arka planı olarak gösterir. Tüm ülkelerde mevcut değildir</string>
   <string name="morphe_music_artwork_background_brightness_title">Arka plan videosu parlaklığı</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Alt gradyanı gizle</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Arka plan videosunu, alt kısmını gizleyen gradyan olmadan oynatıcının en altına kadar gösterir</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music hareketli kapak görseli</string>
   <string name="morphe_music_apple_music_artwork_summary">Albümün varsa Apple Music animasyonlu albüm kapağını oynatıcıda gösterir</string>
   <string name="morphe_music_animated_artwork_priority_title">Tercih edilen kapak görseli</string>

@@ -726,6 +726,8 @@ O banco de dados é licenciado sob a Licença de Banco de Dados Aberto ODC (ODbL
   <string name="morphe_music_yandex_music_video_shot_title">Cenas de vídeo do Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Mostra a cena de vídeo do Yandex Music como plano de fundo do player, se a música possuir uma. Não disponível em todos os países</string>
   <string name="morphe_music_artwork_background_brightness_title">Brilho do vídeo de fundo</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Ocultar gradiente inferior</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Exibe o vídeo de fundo até a parte inferior do reprodutor, sem o gradiente que oculta a parte inferior</string>
   <string name="morphe_music_apple_music_artwork_title">Capa animada do Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Mostra a arte do álbum animada do Apple Music no player, se o álbum possuir uma</string>
   <string name="morphe_music_animated_artwork_priority_title">Arte preferida</string>

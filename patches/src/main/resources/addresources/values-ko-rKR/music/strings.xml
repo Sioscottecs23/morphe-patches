@@ -726,6 +726,8 @@ Discord 계정으로 로그인해야 합니다"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music 비디오 샷</string>
   <string name="morphe_music_yandex_music_video_shot_summary">곡에 Yandex Music 비디오 샷이 있는 경우 이를 플레이어 배경으로 표시합니다. 일부 국가에서는 사용할 수 없습니다</string>
   <string name="morphe_music_artwork_background_brightness_title">배경 비디오 밝기</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">하단 그라데이션 숨기기</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">하단 부분을 가리는 그라데이션 없이 플레이어 하단까지 배경 비디오를 표시합니다</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music 애니메이션 아트워크</string>
   <string name="morphe_music_apple_music_artwork_summary">앨범에 Apple Music 애니메이션 앨범 아트워크가 있는 경우 플레이어에 표시합니다</string>
   <string name="morphe_music_animated_artwork_priority_title">선호하는 아트워크</string>

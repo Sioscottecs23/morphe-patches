@@ -377,7 +377,7 @@ Second \"item\" text"</string>
   <string name="morphe_navigation_bar_shortcut_favorite_editor">Subreddit kegemaran</string>
   <string name="morphe_navigation_bar_shortcut_modqueue">Queue mod</string>
   <string name="morphe_navigation_bar_shortcut_morphe">Morphe</string>
-  <string name="morphe_navigation_bar_shortcut_morphe_editor">Pengaturan Morphe</string>
+  <string name="morphe_navigation_bar_shortcut_morphe_editor">Tetapan Morphe</string>
   <string name="morphe_navigation_bar_shortcut_popular">Popular</string>
   <string name="morphe_navigation_bar_shortcut_popular_editor">r/popular</string>
   <string name="morphe_navigation_bar_shortcut_saved">Disimpan</string>

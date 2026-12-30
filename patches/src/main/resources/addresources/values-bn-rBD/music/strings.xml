@@ -726,6 +726,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music ভিডিও শট</string>
   <string name="morphe_music_yandex_music_video_shot_summary">গানের Yandex Music ভিডিও শট থাকলে তা প্লেয়ারের ব্যাকগ্রাউন্ড হিসেবে দেখায়। সব দেশে উপলব্ধ নয়</string>
   <string name="morphe_music_artwork_background_brightness_title">ব্যাকগ্রাউন্ড ভিডিওর উজ্জ্বলতা</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">নিচের গ্রেডিয়েন্ট হাইড করুন</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">প্লেয়ারের একদম নিচ পর্যন্ত ব্যাকগ্রাউন্ড ভিডিওটি দেখায়, নিচের অংশ হাইড করার গ্রেডিয়েন্ট ছাড়াই</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music অ্যানিমেটেড আর্টওয়ার্ক</string>
   <string name="morphe_music_apple_music_artwork_summary">অ্যালবামের Apple Music অ্যানিমেটেড আর্টওয়ার্ক থাকলে তা প্লেয়ারে দেখায়</string>
   <string name="morphe_music_animated_artwork_priority_title">পছন্দসই আর্টওয়ার্ক</string>

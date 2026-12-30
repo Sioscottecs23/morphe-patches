@@ -726,6 +726,8 @@ Die databasis is gelisensieer onder die ODC Open Database License (ODbL). Inskry
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music-videobeelde</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Wys die videobeeld van Yandex Music as die agtergrond van die speler, as die liedjie een het. Nie beskikbaar in alle lande nie</string>
   <string name="morphe_music_artwork_background_brightness_title">Agtergrondvideo-helderheid</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Steek onderste gradiënt weg</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Wys die agtergrondvideo tot aan die onderkant van die speler, sonder die gradiënt wat die onderste deel daarvan wegsteek</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music geanimeerde kunswerk</string>
   <string name="morphe_music_apple_music_artwork_summary">Wys die geanimeerde albumkunswerk van Apple Music in die speler, as die album een het</string>
   <string name="morphe_music_animated_artwork_priority_title">Voorkeur kunswerk</string>

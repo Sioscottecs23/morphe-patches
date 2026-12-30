@@ -418,6 +418,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music வீடியோ ஷாட்கள்</string>
   <string name="morphe_music_yandex_music_video_shot_summary">பாட்டில் இருந்தால், Yandex Music-ன் வீடியோ ஷாட்டை பிளேயரின் பின்னணியாகக் காட்டுகிறது. அனைத்து நாடுகளிலும் கிடைப்பதில்லை</string>
   <string name="morphe_music_artwork_background_brightness_title">பின்னணி வீடியோ பிரகாசம்</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">கீழ் கிரேடியன்ட்டை மறைக்கவும்</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">பிளேயரின் அடிப்பகுதி வரை பின்னணி வீடியோவைக் காட்டும், அதன் கீழ் பகுதியை மறைக்கும் கிரேடியண்ட் இல்லாமல் இருக்கும்</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music அனிமேட்டட் கலைப்படைப்பு</string>
   <string name="morphe_music_apple_music_artwork_summary">ஆல்பத்தில் இருந்தால், Apple Music-ன் அனிமேட்டட் ஆல்பம் கலைப்படைப்பை பிளேயரில் காட்டுகிறது</string>
   <string name="morphe_music_animated_artwork_priority_title">விருப்பமான கலைப்படைப்பு</string>

@@ -724,6 +724,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music видео снимци</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Приказује видео снимак Yandex Music-а као позадину плејера, ако песма поседује ист. Није доступно у svim земљама</string>
   <string name="morphe_music_artwork_background_brightness_title">Осветљеност позадинског видеа</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Сакриј доњи градијент</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Приказује позадински видео све до дна плеера, без градијента који прикрива његов доњи део</string>
   <string name="morphe_music_apple_music_artwork_title">Анимирани уметнички рад Apple Music-а</string>
   <string name="morphe_music_apple_music_artwork_summary">Приказује анимиран омот албума са Apple Music-а у плејеру, ако албум поседује ист</string>
   <string name="morphe_music_animated_artwork_priority_title">Преферирани уметнички рад</string>

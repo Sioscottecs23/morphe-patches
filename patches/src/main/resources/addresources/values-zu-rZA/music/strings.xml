@@ -724,6 +724,8 @@ I-database inomlayezi ngaphansi kwe-ODC Open Database License (ODbL). Okungena k
   <string name="morphe_music_yandex_music_video_shot_title">Izithombe zevidiyo zeYandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Khombisa isithombe sevidiyo seYandex Music njengengemuva kodlali, uma ingoma inayo. Akutholakali kuzo zonke izizwe</string>
   <string name="morphe_music_artwork_background_brightness_title">Ukhanyiso lwevidiyo yengemuva</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Fihla i-gradient yezansi</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Ikhombisa ividiyo yasemuva kufika phansi kwesidlali, ngaphandle kwe-gradient efihla ingxenye yayo engaphansi</string>
   <string name="morphe_music_apple_music_artwork_title">Umsebenzi wobuciko ohambayo we-Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Khombisa imidlalo yezithombe ye-album ehambayo yeApple Music kudlali, uma i-album inayo</string>
   <string name="morphe_music_animated_artwork_priority_title">Ubuciko obukhethwe</string>

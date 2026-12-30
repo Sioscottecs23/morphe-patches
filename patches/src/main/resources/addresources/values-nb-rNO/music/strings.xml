@@ -726,6 +726,8 @@ Databasen er lisensiert under ODC Open Database License (ODbL). Oppføringer fra
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music-videoklipp</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Viser videoklippet fra Yandex Music som bakgrunn i spilleren, hvis sangen har et. Tilgjengelig i ikke alle land</string>
   <string name="morphe_music_artwork_background_brightness_title">Lysstyrke for bakgrunnsvideo</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Skjul nederste gradient</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Viser bakgrunnsvideoen helt ned til bunnen av spilleren, uten gradienten som skjuler den nedre delen</string>
   <string name="morphe_music_apple_music_artwork_title">Animert coverkunst fra Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Viser animert albumartwork fra Apple Music i spilleren, hvis albumet har en</string>
   <string name="morphe_music_animated_artwork_priority_title">Foretrukket kunstverk</string>

@@ -726,6 +726,8 @@ Discord アカウントでのログインが必要です"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Musicビデオショット</string>
   <string name="morphe_music_yandex_music_video_shot_summary">曲にYandex Musicのビデオショットがある場合、それをプレイヤーの背景として表示します。すべての国で利用できるわけではありません</string>
   <string name="morphe_music_artwork_background_brightness_title">背景ビデオの明るさ</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">ボトムグラデーションを非表示にする</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">下部を隠すグラデーションなしで、プレイヤーの最下部まで背景ビデオを表示します</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music アニメーションアートワーク</string>
   <string name="morphe_music_apple_music_artwork_summary">アルバムにアニメーション付きアルバムアートワークがある場合、Apple Musicのそれをプレイヤーに表示します</string>
   <string name="morphe_music_animated_artwork_priority_title">優先的に使用するアートワーク</string>

@@ -726,6 +726,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">Yandex Music 视频片段</string>
   <string name="morphe_music_yandex_music_video_shot_summary">如果歌曲具有 Yandex Music 视频片段，则将其显示为播放器的背景。并非所有国家/地区均可用</string>
   <string name="morphe_music_artwork_background_brightness_title">背景视频亮度</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">隐藏底部渐变</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">将背景视频显示到播放器底部，而无需用于隐藏其下半部分的渐变</string>
   <string name="morphe_music_apple_music_artwork_title">Apple Music 动态封面</string>
   <string name="morphe_music_apple_music_artwork_summary">如果专辑具有动态封面，则在播放器中显示 Apple Music 的动态专辑封面</string>
   <string name="morphe_music_animated_artwork_priority_title">首选封面</string>

@@ -726,6 +726,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_yandex_music_video_shot_title">วิดีโอช็อตของ Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">แสดงวิดีโอช็อตของ Yandex Music เป็นพื้นหลังของเครื่องเล่น หากเพลงนั้นมีข้อมูลดังกล่าว ไม่สามารถใช้งานได้ในบางประเทศ</string>
   <string name="morphe_music_artwork_background_brightness_title">ความสว่างของวิดีโอพื้นหลัง</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">ซ่อนการไล่ระดับสีด้านล่าง</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">แสดงวิดีโอพื้นหลังลงไปจนถึงด้านล่างของเครื่องเล่น โดยไม่มีการไล่ระดับสีที่บดบังส่วนล่าง</string>
   <string name="morphe_music_apple_music_artwork_title">ภาพอาร์ตเวิร์กแบบเคลื่อนไหวของ Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">แสดงอาร์ตเวิร์กอัลบั้มแบบเคลื่อนไหวของ Apple Music ในเครื่องเล่น หากอัลบั้มนั้นมีข้อมูลดังกล่าว</string>
   <string name="morphe_music_animated_artwork_priority_title">อาร์ตเวิร์กที่ต้องการ</string>

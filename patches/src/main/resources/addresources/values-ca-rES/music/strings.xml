@@ -726,6 +726,8 @@ La base de dades està llicenciada sota la llicència ODC Open Database License 
   <string name="morphe_music_yandex_music_video_shot_title">Plans de vídeo de Yandex Music</string>
   <string name="morphe_music_yandex_music_video_shot_summary">Mostra el pla de vídeo de Yandex Music com a fons del reproductor, si la cançó en té un. No està disponible a tots els països</string>
   <string name="morphe_music_artwork_background_brightness_title">Brillantor del vídeo de fons</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_title">Ocultar el gradient inferior</string>
+  <string name="morphe_music_artwork_background_hide_bottom_gradient_summary">Mostra el vídeo de fons fins a la part inferior del reproductor, sense el gradient que en oculta la part baixa</string>
   <string name="morphe_music_apple_music_artwork_title">Portada animada d\'Apple Music</string>
   <string name="morphe_music_apple_music_artwork_summary">Mostra l\'art animat de l\'àlbum d\'Apple Music al reproductor, si l\'àlbum en té un</string>
   <string name="morphe_music_animated_artwork_priority_title">Obra artística preferida</string>
